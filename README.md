@@ -10,7 +10,16 @@ A Raycast extension for macOS and Windows that rewrites selected text, previews 
 - Allow Raycast Accessibility access in macOS Privacy & Security for selection and paste. Some apps and protected fields do not support these actions.
 - One configured provider. You do not need an API key for the default Apple model or local Ollama.
 
-## Setup
+## Install a release
+
+Download the `.rayext` file for your platform from the [latest GitHub release](https://github.com/AbhishekTripathi/raycast-tone-shifter/releases/latest):
+
+- macOS: `tone-shifter-macOS.rayext`
+- Windows: `tone-shifter-Windows.rayext`
+
+Open the downloaded file with Raycast or drag it into Raycast. Confirm the import, then open **Raycast Settings > Extensions > Tone Shifter** to choose a provider and configure its settings.
+
+## Development setup
 
 From the cloned extension directory containing `package.json`:
 
