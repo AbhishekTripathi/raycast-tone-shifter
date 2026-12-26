@@ -159,6 +159,7 @@
     "build": "node scripts/raycast.cjs build",
     "dev": "node scripts/raycast.cjs develop",
     "bundle": "node scripts/raycast.cjs bundle",
+    "publish": "ray publish",
     "test": "node --test tests/preview.test.mjs",
     "lint": "ray lint",
     "typecheck": "tsc --noEmit"
